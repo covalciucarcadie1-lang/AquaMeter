@@ -24,3 +24,11 @@ AquaMeter este o aplicație desktop pentru evidența citirilor contorului de ap�
 `cost = consum × tarif`
 
 Exemplu: pentru indicațiile 121,4 m³ și 125,6 m³ și tariful de 18,50 lei/m³, consumul este 4,2 m³, iar costul este 77,70 lei.
+
+## Fluxul principal
+
+1. Utilizatorul introduce data, indicația curentă și tariful.
+2. Aplicația validează datele și compară indicația cu ultima citire.
+3. Pentru date valide, calculează consumul și costul, apoi salvează citirea.
+4. Utilizatorul poate consulta istoricul sau modifica tariful pentru calculele viitoare.
+
