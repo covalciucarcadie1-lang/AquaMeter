@@ -1,5 +1,7 @@
 # AquaMeter
 
+**Autor:** Covalciuc Arcadie (PT-215)
+
 AquaMeter este o aplicație desktop pentru evidența citirilor contorului de apă. Utilizatorul înregistrează data, indicația curentă și tariful, iar aplicația calculează consumul în metri cubi și costul, păstrează istoricul și permite actualizarea tarifului.
 
 ## Funcții descrise în lucrările anterioare
@@ -31,4 +33,5 @@ Exemplu: pentru indicațiile 121,4 m³ și 125,6 m³ și tariful de 18,50 lei/m�
 2. Aplicația validează datele și compară indicația cu ultima citire.
 3. Pentru date valide, calculează consumul și costul, apoi salvează citirea.
 4. Utilizatorul poate consulta istoricul sau modifica tariful pentru calculele viitoare.
+
 
