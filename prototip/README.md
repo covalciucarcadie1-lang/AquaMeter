@@ -1,0 +1,1 @@
+Wireframe-ul AquaMeter din acest folder a fost realizat pe baza cerințelor interfeței din LP2. Pentru predarea LP05, poate fi recreat în Figma și completat cu legături între ecrane și comentarii, conform cerințelor acelei lucrări.
